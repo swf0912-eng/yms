@@ -2489,5 +2489,13 @@
     }, 1000);
 </script>
 
+
+    <!-- 禁用右鍵選單與手機長按選單 -->
+    <style>
+        * { -webkit-touch-callout: none; }
+    </style>
+    <script>
+        document.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+    </script>
 </body>
 </html>
